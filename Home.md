@@ -23,6 +23,34 @@
 
 [[OOP2015실습1-1|OOP2015실습1-1]] Java Program 테스트
 
+작업할 폴더 $myFolder를 정한다. 그곳으로 이동하여 HelloJava.java 코드를 작성한다.
+```
+$myFolder> dir
+HelloJava.java
+$myFolder> javac HelloJava.java
+$myFolder> dir
+HelloJava.class
+HelloJava.java
+$myFolder> java HelloJava
+Program Says Hello Java
+$myFolder> javap -c HelloJava > HelloJava.bc
+$myFolder> type HelloJava.bc
+Compiled from "HelloJava.java"
+public class HelloJava {
+  public HelloJava();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void main(java.lang.String[]);
+    Code:
+       0: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+       3: ldc           #3                  // String Hello World
+       5: invokevirtual #4                  // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       8: return
+}
+```
 #### 실습 2 - 기본 프로그래밍
 
 [[OOP2015실습2-1|OOP2015실습2-1]] Math 클래스 사용하기

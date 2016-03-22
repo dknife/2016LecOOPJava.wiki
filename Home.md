@@ -21,7 +21,7 @@
 
 #### 실습 1 - JDK 사용
 
-[[OOP2015실습1-1|OOP2015실습1-1]] Java Program 테스트
+실습1-1(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex01_Mult/src/Mult.java)
 
 작업할 폴더 $myFolder를 정한다. 그곳으로 이동하여 HelloJava.java 코드를 작성한다.
 ```

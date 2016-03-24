@@ -56,10 +56,11 @@ public class HelloJava {
 [OOP2015실습2-1 System.in을 InputStreamReader로 읽기]
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_SystemIn/src/SystemIn.java)
 
-[[OOP2015실습2-2|OOP2015실습2-2]] 시스템 입력 읽고 출력하기 
+[OOP2015실습2-2 System.in을 Scanner로 읽기] 
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_SystemIn/src/SystemIn.java)
 
-[[OOP2015실습2-3|OOP2015실습2-3]] 스캐너 입력 처리 예
-
+[OOP2015실습2-3 환산점과 평점 계산하기]
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_SystemIn/src/SystemIn.java)
 
 #### 실습 3 - 반복문
 

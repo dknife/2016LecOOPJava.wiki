@@ -57,7 +57,7 @@ public class HelloJava {
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_SystemIn/src/SystemIn.java)
 
 [OOP2015실습2-2 System.in을 Scanner로 읽기] 
-(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_SystemIn/src/SystemIn.java)
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_ScannerIn/src/ScannerIn.java)
 
 [OOP2015실습2-3 환산점과 평점 계산하기]
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_SystemIn/src/SystemIn.java)

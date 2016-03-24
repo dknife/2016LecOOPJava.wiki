@@ -53,7 +53,8 @@ public class HelloJava {
 ```
 #### 실습 2 - 기본 프로그래밍
 
-[[OOP2015실습2-1|OOP2015실습2-1]] Math 클래스 사용하기
+[OOP2015실습2-1 System.in을 InputStreamReader로 읽기]
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_SystemIn/src/SystemIn.java)
 
 [[OOP2015실습2-2|OOP2015실습2-2]] 시스템 입력 읽고 출력하기 
 

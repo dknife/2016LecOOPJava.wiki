@@ -22,9 +22,11 @@
 [실습3-1 두 수 사이의 소수의 개수 구하기]
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex03_PrimeNumbers/src/PrimeNumbers.java)
 
-[실습3-1 두 수 사이의 소수의 개수 구하기 (속도 개선)]
+[실습3-2 두 수 사이의 소수의 개수 구하기 (속도 개선)]
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex03_PrimeNumbers2/src/PrimeNumbers.java)
 
+[실습3-3 배열 다루기 기초]
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex03_ArrayKillMax/src/ArrayKillMax.java)
 
 #### 실습 2 - 기본 프로그래밍
 

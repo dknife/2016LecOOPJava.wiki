@@ -17,8 +17,7 @@
 
 ------------------
 
-#### 실습 2 - 기본 프로그래밍
-
+#### 실습 3 - 반복/조건
 
 [실습2-1 두 수 사이의 소수의 개수 구하기]
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex03_PrimeNumbers/src/PrimeNumbers.java)
@@ -27,11 +26,19 @@
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex03_PrimeNumbers2/src/PrimeNumbers.java)
 
 
-[OOP2015실습2-2 System.in을 Scanner로 읽기] 
+#### 실습 2 - 기본 프로그래밍
+
+
+[실습2-1 시스템 입력]
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_SystemIn/src/SystemIn.java)
+
+[실습2-2 System.in을 Scanner로 읽기] 
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_ScannerIn/src/ScannerIn.java)
 
-[OOP2015실습2-3 환산점과 평점 계산하기]
+[실습2-3 환산점과 평점 계산하기]
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_AverageGrade/src/AverageGrade.java)
+
+
 
 
 #### 실습 1 - JDK 사용

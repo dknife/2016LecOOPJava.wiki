@@ -19,10 +19,10 @@
 
 #### 실습 3 - 반복/조건
 
-[실습2-1 두 수 사이의 소수의 개수 구하기]
+[실습3-1 두 수 사이의 소수의 개수 구하기]
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex03_PrimeNumbers/src/PrimeNumbers.java)
 
-[실습2-1 두 수 사이의 소수의 개수 구하기 (속도 개선)]
+[실습3-1 두 수 사이의 소수의 개수 구하기 (속도 개선)]
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex03_PrimeNumbers2/src/PrimeNumbers.java)
 
 

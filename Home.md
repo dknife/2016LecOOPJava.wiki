@@ -17,7 +17,14 @@
 
 ------------------
 
-------------------
+#### 실습 2 - 기본 프로그래밍
+
+[실습2-1 두 수 사이의 소수의 개수 구하기]
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex03_PrimeNumbers/src/PrimeNumbers.java)
+
+[실습2-1 두 수 사이의 소수의 개수 구하기 (속도 개선)]
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex03_PrimeNumbers2/src/PrimeNumbers.java)
+
 
 #### 실습 1 - JDK 사용
 
@@ -51,13 +58,8 @@ public class HelloJava {
        8: return
 }
 ```
-#### 실습 2 - 기본 프로그래밍
 
-[실습2-1 두 수 사이의 소수의 개수 구하기]
-(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex03_PrimeNumbers/src/PrimeNumbers.java)
-
-[실습2-1 두 수 사이의 소수의 개수 구하기 (속도 개선)]
-(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_SystemIn/src/SystemIn.java)
+------------- prev
 
 [OOP2015실습2-2 System.in을 Scanner로 읽기] 
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex02_ScannerIn/src/ScannerIn.java)

@@ -26,7 +26,7 @@
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex04_Arguments/src/Arguments.java)
 
 [실습4-3 인자와 예외 - 간단한 계산기]
-
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex04_ArgumentsAndException/src/Arguments.java)
 
 #### 실습 3 - 반복/조건
 

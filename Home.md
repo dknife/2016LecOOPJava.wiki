@@ -20,7 +20,7 @@
 #### 실습 4 - 배열과 foreach 연습
 
 [실습4-1 배열과 for-each]
-()
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex04_ArrayTest/src/ArrayTest.java)
 
 #### 실습 3 - 반복/조건
 

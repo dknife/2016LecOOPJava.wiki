@@ -39,7 +39,7 @@ min = 1
 #### 실습 5 - 클래스
 
 [실습5-1 클래스 실습 1 - 지수]
-(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex04_ArrayTest/src/ArrayTest.java)
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex05_01_Exp/src/Exp.java)
 
 [실습5-2 클래스 실습 2 - 복수 클래스]
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex04_ArrayTest/src/ArrayTest.java)

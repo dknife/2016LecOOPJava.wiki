@@ -47,6 +47,9 @@ min = 1
 [실습5-3 클래스 실습 3 - 클래스 객체 배열]
 ()
 
+[실습5-4 클래스 실습 4 - 클래스 객체 배열 다루기 2 (학생 성적 등수 구하기)]
+(https://github.com/dknife/2016LecOOPJava/tree/master/ExCodes/Ex05_04_StudentScores/src)
+
 #### 실습 4 - 배열과 foreach 연습
 
 [실습4-1 배열과 for-each]

@@ -42,7 +42,7 @@ min = 1
 (https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex05_01_Exp/src/Exp.java)
 
 [실습5-2 클래스 실습 2 - 복수 클래스]
-(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex04_ArrayTest/src/ArrayTest.java)
+(https://github.com/dknife/2016LecOOPJava/tree/master/ExCodes/Ex05_02_ClassEx/src)
 
 [실습5-3 클래스 실습 3 - 클래스 객체 배열]
 ()

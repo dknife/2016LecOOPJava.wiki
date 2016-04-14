@@ -31,8 +31,21 @@ java find min 1 2 3 4 5 6 7 8 9
 
 min = 1
 
+[숙제1 답]
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex04_ArrayTest/src/ArrayTest.java)
 
+--------------------
 
+#### 실습 5 - 클래스
+
+[실습5-1 클래스 실습 1 - 지수]
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex04_ArrayTest/src/ArrayTest.java)
+
+[실습5-2 클래스 실습 2 - 복수 클래스]
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex04_ArrayTest/src/ArrayTest.java)
+
+[실습5-3 클래스 실습 3 - 클래스 객체 배열]
+()
 
 #### 실습 4 - 배열과 foreach 연습
 

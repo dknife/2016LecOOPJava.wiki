@@ -32,7 +32,7 @@ java find min 1 2 3 4 5 6 7 8 9
 min = 1
 
 [숙제1 답]
-(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/Ex04_ArrayTest/src/ArrayTest.java)
+(https://github.com/dknife/2016LecOOPJava/blob/master/ExCodes/MinMax/src/MinMax.java)
 
 --------------------
 

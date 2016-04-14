@@ -45,7 +45,7 @@ min = 1
 (https://github.com/dknife/2016LecOOPJava/tree/master/ExCodes/Ex05_02_ClassEx/src)
 
 [실습5-3 클래스 실습 3 - 클래스 객체 배열]
-()
+(https://github.com/dknife/2016LecOOPJava/tree/master/ExCodes/Ex05_03_ClassArray/src)
 
 [실습5-4 클래스 실습 4 - 클래스 객체 배열 다루기 2 (학생 성적 등수 구하기)]
 (https://github.com/dknife/2016LecOOPJava/tree/master/ExCodes/Ex05_04_StudentScores/src)

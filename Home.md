@@ -45,6 +45,9 @@ min = 1
 [실습6-1 메소드 오버로딩]
 (https://github.com/dknife/2016LecOOPJava/tree/master/ExCodes/Ex06_01_Overloading/src)
 
+[실습6-2 상속과 업캐스팅]
+(https://github.com/dknife/2016LecOOPJava/tree/master/ExCodes/Ex06_02_Inheritance/src)
+
 #### 실습 5 - 클래스
 
 [실습5-1 클래스 실습 1 - 지수]

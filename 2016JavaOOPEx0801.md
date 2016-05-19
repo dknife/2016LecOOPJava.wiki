@@ -9,7 +9,7 @@ public class CurrentTime {
 		Calendar curTime = Calendar.getInstance();
 		Calendar birthDay = Calendar.getInstance();
 
-		birthDay.set(1970,8,13);
+		birthDay.set(1990,2,2);
 		
 		long daysPassed =  daysBetween(birthDay, curTime);
 		

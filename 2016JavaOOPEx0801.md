@@ -13,7 +13,7 @@ public class CurrentTime {
 		
 		long daysPassed =  daysBetween(birthDay, curTime);
 		
-		System.out.println(daysPassed*3);
+		System.out.println(daysPassed);
 	}
 	
 	static long daysBetween(Calendar s, Calendar e) {

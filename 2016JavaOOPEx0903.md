@@ -1,5 +1,4 @@
 ``` java
-
 import java.util.*;
 
 public class myDictionary {
@@ -19,9 +18,15 @@ public class myDictionary {
 			
 			dictionary.put(key, value);
 		}
-		String meaning = dictionary.get("hello");
-		System.out.println(meaning);
+		
+		while(true) {
+			System.out.println("search key:");
+			String key = myScanner.next();
+			if(key.equals("end")) break;
+			
+			System.out.println("meaning: " + dictionary.get(key));
+			
+		}
 	}
 }
-
 ```

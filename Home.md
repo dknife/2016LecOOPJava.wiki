@@ -45,6 +45,14 @@ min = 1
 
 --------------------
 
+#### 실습 9 - Generics / Collection
+
+[[Vector 간단 예제|2016JavaOOPEx0901]]
+
+[[Vector를 이용한 객체 저장|2016JavaOOPEx0902]]
+
+
+
 #### 실습 8 - 패키지 활용
 
 [[Calendar를 이용하여 살아온 날 수 계산하기|2016JavaOOPEx0801]]

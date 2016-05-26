@@ -1,6 +1,5 @@
 ``` java
-
-import java.util.Vector;
+import java.util.*;
 
 class Point {
 	private int x;
@@ -28,10 +27,10 @@ public class PointVector {
 		
 		v.insertElementAt(new Point(0,0), 2);
 		
-		for(int i=0;i<v.size();i++) {
-			System.out.println(v.get(i));
+		Iterator<Point> it = v.iterator();
+		while(it.hasNext()) {
+			System.out.println(it.next());
 		}
 	}
 }
-
 ```

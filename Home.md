@@ -1,4 +1,5 @@
-<h2><a href="http://dknife.github.io">강영민 홈페이지로 돌아가기</a></h2>
+<h2><a href="https://github.com/dknife/dknife.github.io/wiki">강영민 홈페이지로 돌아가기</a></h2>
+
 
 ###2016-1학기 동명대학교 게임공학과
 
